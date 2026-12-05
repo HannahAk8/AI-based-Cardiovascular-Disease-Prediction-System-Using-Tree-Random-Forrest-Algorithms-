@@ -605,3 +605,19 @@ index,age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,target
 603,68,1,0,144,193,1,1,141,0,3.4,1,2,0,0,0,0,0,3.0
 604,57,1,0,130,131,0,1,115,1,1.2,1,1,0,0,0,0,0,3.0
 605,57,0,1,130,236,0,0,174,0,0.0,1,1,0,0,0,0,0,2.0
+
+Key :
+Age =Age of the patient in years
+sex=	Biological Sex	1 = Male, 0 = Female
+cp=Chest= Pain Type	0 = Typical angina, 1 = Atypical angina, 2 = Non-anginal pain, 3 = Asymptomatic
+tresbps= Resting Blood Pressure	Measured in mm Hg (millimeters of mercury) on admission to the hospital
+chol= Serum Cholesterol	Measured in mg/dl
+fbs= Fasting Blood Sugar	1 = Greater than 120 mg/dl (True), 0 = 120 mg/dl or less (False)
+restecg	Resting ECG Results	0 = Normal, 1 = ST-T wave abnormality, 2 = Left ventricular hypertrophy
+thalach=	Max Heart Rate	Maximum heart rate achieved during exercise
+exang=	Exercise-Induced Angina	1 = Yes (chest pain during exercise), 0 = No
+oldpeak=	ST Depression	ST depression induced by exercise relative to rest (measures heart stress)
+slope=	Peak Exercise ST Slope	0 = Upsloping, 1 = Flat, 2 = Downsloping
+ca=	Major Vessels Colored	Number of major blood vessels (0–3) colored by fluoroscopy
+thal=	Thalassemia (Blood Disorder)	0 = Normal, 1 = Fixed defect, 2 = Reversible defect (or text labels in raw UCI)
+target=	Final Diagnosis	1 = Heart Disease Present, 0 = No Heart Disease
