@@ -1,7 +1,7 @@
 # AI-based-Cardiovascular-Disease-Prediction-System-Using-Tree-Random-Forrest-Algorithms-
 
 About This Project!
-This repository contains the code for my cardiovascular disease prediction survey and machine learning model. My original goal was to create a fully interactive web application, but I ran into some technical hurdles with my computer acting up along the way.
+This repository contains the code for my cardiovascular disease prediction survey and machine learning model. My original goal was to create a fully interactive web application, but I ran into some technical difficulties with my computer acting up along the way.
 
 Fortunately, I was able to successfully build the core machine learning pipeline and deploy the project! Working alongside Gemini (AI) to walk through the difficult steps made learning Python an enjoyable experience. I am so excited to keep using Python and machine learning in the future as I continue improving my coding skills!!
 
