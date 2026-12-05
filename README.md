@@ -1,4 +1,4 @@
-# AI-based-Cardiovascular-Disease-Prediction-System-Using-Tree-Random-Forrest-Algorithms-
+# Cardiovascular-Disease-Prediction-System-Using-Tree-Random-Forrest-Algorithms-
 
 About This Project!
 This repository contains the code for my cardiovascular disease prediction survey and machine learning model. My original goal was to create a fully interactive web application, but I ran into some technical difficulties with my computer acting up along the way.
